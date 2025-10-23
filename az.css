@@ -1,0 +1,492 @@
+* {
+    margin: 0px;
+}
+.menu2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;   
+}
+.menu1{
+    background-color: #252B42;
+}
+.a2 {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    color: white;
+}
+.a {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    color: white;
+}
+
+.a3 {
+    display: none;
+}
+.a2 button {
+    padding: 10px 40px;
+    border-radius:4px ;
+    background-color: #23A6F0;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border: none;
+}
+.azz {
+    display: flex;
+    align-items: center;
+}
+
+.asz1 {
+    width: 50%;
+    font-size: 40px;
+    color: white;
+}
+.asz2 {
+    margin-top: 30px;
+    width: 35%;
+    font-size: 20px;
+    color: white;
+}
+.box2 {
+    position: absolute;
+    left: 380px;
+    top: 380px;
+}
+.tel1 {
+    position: relative;
+    left: 750px;
+    top: 120px;
+}
+.knopka {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-top: 50px;
+}
+.ka1 {
+    padding: 12px 30px;
+    background-color: #23A6F0;
+    color: white;
+    border-radius: 36px;
+    border: none;
+}
+.ka2 {
+    padding: 12px 30px;
+    background-color: #252B42;
+    color: white;
+    border-radius: 36px;
+    border: 2px solid white;
+}
+.b2 {
+    display: flex;
+    align-items: center;
+    width: 20%;
+    text-align: center;
+    color: white;
+    margin-top: 300px;
+    margin-left: 620px;
+}
+.h2 {
+    width: 25%;
+    text-align:center;
+    margin-top: 20px;
+    margin-left: 590px;
+    color: #737373;
+}
+.boxs {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(3,25%);
+    grid-template-rows: repeat(2, 200px);
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+.ats  {
+    margin-top: 75px;
+    display: flex;
+    margin-left: 80px;
+    justify-content: center;
+    color: white;
+    margin-top: 20px;
+}
+.flex1 p {
+    width: 50%;
+    margin-left: 145px;
+    color: white;
+}
+.kop1 {
+    border:  2px solid white;
+    height: 100%;
+}
+.h4 {
+    font-size: 40px;
+    margin-left: 620px;
+    color: white;
+    margin-top: 100px;
+}
+.p7 {
+    margin-top: 20px;
+    line-height: 20px;
+    width: 25%;
+    margin-left: 580px;
+    color: white;
+    text-align: center;
+}
+.grid2 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+    justify-content: center;
+}
+.h7 {
+    margin-top: 100px;
+    color: white;
+    margin-left: 700px;
+}
+.ip {
+    width: 25%;
+    color: #737373;
+    margin-left: 570px;
+    margin-top: 20px;
+    text-align: center;
+    align-items: center;
+}
+.azd5 {
+    display: grid;
+    grid-template-columns: repeat(2,30%);
+    grid-template-rows: 200px;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+}
+.all3 {
+    background-color: white;
+    width: 60%;
+    margin-top: 50px;
+    border-radius: 6px;
+    margin-left: 300px;
+    height: 440px;
+}
+.all3 p{
+    width: 36%;
+    color: #737373;
+    margin-top: 50px;
+    margin-left: 300px;
+    text-align: center;
+}
+.zwezda2 {
+    margin-top: 50px;
+    margin-left: 450px;
+}
+.photo2 {
+    position: relative;
+    top: 3px;
+}
+.v5 {
+    color: #252B42;
+    margin-left: 400px;
+    margin-top: 20px;
+}
+.all3 h3 {
+    margin-top: 20px;
+    margin-left: 425px;
+    color: #737373;
+}
+.photo3 {
+    margin-top: 50px;
+    margin-left: 420px;
+}
+.v {
+    margin-top: 100px;
+    margin-left: 700px;
+    color: white;
+}
+.p9 {
+    width: 25%;
+    text-align: center;
+    color: white;
+    line-height: 20px;
+    margin-top: 20px;
+    margin-left: 550px;
+}
+.azd4 {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(4,20%);
+    grid-template-rows: 100px;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.grid3 {
+    padding: 30px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+.grid3 P {
+    width: 70%;
+    margin-top: 30px;
+}
+.text4 h3 {
+    font-size: 28px;
+    color: #23A6F0;
+}
+.text5 button {
+    margin-top: 25px;
+    padding: 10px 20px;
+    background-color: #23A6F0;
+    border-radius: 10px;
+    border: none;
+    color: white;
+}
+.all6 {
+    margin-top: 150px;
+    display: flex;
+    align-items: center;
+    color: white;
+    width: 90%;
+    gap: 250px;
+}
+form {
+    background-color: white;
+    position: absolute;
+    left: 720px;
+   margin-top: -709px;
+    width: 400px;
+    padding-left: 150px;
+}
+label p {
+    margin-top:50px ;
+}
+label input {
+    margin-top: 10px;
+}
+input {
+    padding: 20px 0px;
+    padding-left: 15px;
+    padding-right: 100px;
+    background-color: #F9F9F9;
+    border: 2px solid #E6E6E6;
+    font-size: 17px;
+}
+.text6 h1 {
+    font-size: 35px;
+    width: 35%;
+}
+.text6 p {
+    margin-top: 40px;
+    font-size: 18px;
+    width: 35%;
+}
+.text6 {
+    margin-left: 300px;
+    padding-bottom: 600px;
+}
+.photo4 {
+    position: absolute;
+    left: 800px;
+    top: 3180px;
+}
+
+
+form h1 {
+    padding: 30px;
+}
+form button {
+    margin-top: 5px;
+    padding: 15px 115px;
+    border-radius: 5px;
+    background-color: #23A6F0;
+    color: white;
+     
+ } 
+.azz7 {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 100%;
+    grid-template-rows: 500px;
+    background-color: white;
+}
+.surati {
+    position: absolute;
+    left: 500px;
+    top: 3800px;
+}
+.omen1{
+    background-color: white;
+    width: 100%;
+    height: 80px;
+}
+.azqa{
+    color: gray;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 20px;
+justify-content: center;
+}
+
+.all8 {
+    padding: 20px 0px;
+    color: #737373;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.azz1 {
+    display: none;
+}
+.azq9 {
+    display: grid;
+    grid-template-columns: repeat(3,25%);
+    grid-template-rows: repeat(150px);
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+}
+.sop4 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+}
+.sop4 p {
+    margin-top: 10px;
+    width: 79%;
+}
+.azq10 {
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:510px){
+    .azz1 {
+        display: block;
+        color: white;
+        font-size: 50px;
+    }
+    .azz1 p {
+        margin-top: 40px;
+        margin-left: 110px;
+    }
+
+    .azz {
+        background-image: none;
+    }
+    .box2 {
+        position: absolute;
+        left: 110px;
+        top: 800px;
+    }
+    .a1{
+        display: none;
+    }
+    .a2
+    {
+        display: none;
+    }
+    .photos4 {
+        display: block;
+        display: flex;
+        gap: 8px;
+        align-items: center;
+    }
+    
+    .asz1 {
+        width: 80%;
+        text-align: center;
+        line-height: 60px;
+
+    }
+    .asz2 {
+        margin-top: 60px;
+        width: 70%;
+        text-align: center;
+        align-items: center;
+        line-height: 30px;
+    }
+    .knopka {
+        flex-wrap: wrap;
+    }
+    .ka1 {
+        margin-top: 10px;
+        margin-left: 25px;
+    }
+    .ka2 {
+        position: relative;
+        bottom: 20px;
+        left: 30px;
+    }
+    .tel {
+        flex-wrap: wrap;
+    }
+    .h2 {
+        display: none;
+    }
+    .tel1 {
+        display: none;
+    }
+    .boxs {
+        display: none;
+    }
+    
+    .box3 {
+        display: block;
+        color: white;
+    }
+    .all10 {
+        display: block;
+        flex-wrap: wrap;
+        flex-direction: column;
+        grid-template-columns: 100%;
+    }
+    .all9 {
+        margin-top: 1600px;
+        flex-wrap: wrap;
+        flex-direction: column;
+        grid-template-columns: 100%;
+        width: 80%;
+        margin-left: 50px;
+    }
+    .grid4 {
+        margin-top: 50px;
+    }
+    .all3 {
+        width: 100%;
+        position: absolute;
+        left: 10px;
+    }
+
+}
